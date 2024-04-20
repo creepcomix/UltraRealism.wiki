@@ -31,6 +31,8 @@
 * Moss Block
 * Mossy Cobblestone
 * Netherrack
+* Oak Leaves
+* Oak Log
 * Oak Planks
 * Obsidian
 * Podzol
@@ -44,4 +46,5 @@
 * Sea Lantern
 * Stone
 * Stone Bricks
+* Terracotta
 * White Concrete
