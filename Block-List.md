@@ -1,7 +1,6 @@
 * Basalt (Top)
 * Beacon
 * Bricks
-* Chiseled Sandstone
 * Chiseled Stone Bricks
 * Coal Block
 * Coal Ore
