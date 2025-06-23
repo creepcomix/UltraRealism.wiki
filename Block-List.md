@@ -2,11 +2,16 @@
 * Barrel
 * Basalt (Top)
 * Beacon
+* Bedrock
 * Birch Planks
 * Bricks
+* Carved Pumpkin
 * Cherry Planks
 * Chiseled Sandstone
 * Chiseled Stone Bricks
+* Chorus Flower
+* Chorus Flower Dead
+* Chorus Plant
 * Coal Block
 * Coal Ore
 * Cobblestone
@@ -23,6 +28,9 @@
 * Dirt
 * Dirt Path (Top)
 * Emerald Block
+* End Rod
+* End Stone
+* End Stone Bricks
 * Farmland
 * Glass
 * Glowstone
@@ -31,20 +39,28 @@
 * Granite
 * Grass
 * Grass Block
+* Grass Block (Snow)
 * Gravel
 * Hay Block
+* Iron Bars
+* Iron Block
+* Jack-O-Lantern
 * Jungle Log (Side)
 * Jungle Planks
 * Magma Block
 * Mangrove Planks
 * Moss Block
 * Mossy Cobblestone
+* Nether Gold Ore
 * Netherrack
 * Oak Leaves
 * Oak Log
 * Oak Planks
 * Obsidian
 * Podzol
+* Pumpkin
+* Purpur Block
+* Purpur Pillar
 * Raw Gold Block
 * Red Mushroom
 * Red Sand
@@ -54,6 +70,7 @@
 * Redstone Ore
 * Sand
 * Sea Lantern
+* Snow
 * Spruce Planks
 * Stone
 * Stone Bricks
